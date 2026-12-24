@@ -215,7 +215,7 @@ function sprite(o, ch, wide) {
   const x = s.getContext('2d'); x.scale(o.S, o.S); x.fillStyle = '#fff'; x.textAlign = 'center';
   x.font = wide ? '700 21px CellKo, sans-serif' : '700 20px Cell, CellKo, Menlo, monospace';
   if (ch === '—') {
-    const m = x.measureText('-'); x.fillRect(1.5, 21 - m.actualBoundingBoxAscent, w + 1, m.actualBoundingBoxAscent + m.actualBoundingBoxDescent);
+    x.fillRect(1.5, 13.82, w + 1, 2.84);
     o.sprites.set(ch, s); return s;
   }
   let dx = 0; if (ch === 'ㅣ') { const m = x.measureText(ch); dx = (m.actualBoundingBoxLeft - m.actualBoundingBoxRight) / 2; }
